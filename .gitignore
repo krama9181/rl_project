@@ -1,0 +1,14 @@
+# 원본 데이터, 전처리 결과, 학습 결과
+data/
+runs/
+*.parquet
+
+# API 키
+.env
+
+__pycache__/
+*.pyc
+.venv/
+
+# 모델 가중치는 Hugging Face에 올린다
+hf_model/model.safetensors

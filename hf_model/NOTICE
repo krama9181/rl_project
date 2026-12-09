@@ -1,0 +1,5 @@
+HyperCLOVA X SEED Model is licensed under the HyperCLOVA X SEED Model License Agreement, Copyright © NAVER Corp. All Rights Reserved.
+
+This model is a Derivative Model of naver-hyperclovax/HyperCLOVAX-SEED-Text-Instruct-0.5B.
+The model weights (model.safetensors) were modified by supervised fine-tuning and reinforcement learning (PPO)
+for Standard Korean to Jeolla dialect conversion.

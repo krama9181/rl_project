@@ -1,0 +1,666 @@
+{"id": "st_set1_collectorjl115_speakerjl1394_64_10_s1", "dataset": "v1_follow", "ok": false, "reason": "D: target에 #이름# 가림, standard는 나한테도"}
+{"id": "st_set1_collectorjl106_speakerjl3586_65_9_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set1_collectorjl106_speakerjl3586_69_8_s1", "dataset": "v1_follow", "ok": false, "reason": "B: target에 많이 추가 (오늘 비가 많이 온대서)"}
+{"id": "st_set1_collectorjl116_speakerjl1254_70_9_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set1_collectorjl121_speakerjl2872_75_7_s1", "dataset": "v1_follow", "ok": false, "reason": "A: standard에 사투리 시안(겨울), 배(베)"}
+{"id": "st_set1_collectorjl116_speakerjl1312_7_6_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set1_collectorjl116_speakerjl1622_81_8_s1", "dataset": "v1_follow", "ok": false, "reason": "B: target에 국 추가 (국 고만 낋이고)"}
+{"id": "st_set1_collectorjl115_speakerjl2372_82_5_s1", "dataset": "v1_follow", "ok": false, "reason": "B: standard 왔으면, target 설거지 다 했으믄"}
+{"id": "st_set1_collectorjl116_speakerjl726_83_6_s1", "dataset": "v1_follow", "ok": false, "reason": "A: standard에 비표준어 테리비"}
+{"id": "st_set1_collectorjl121_speakerjl2872_87_6_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set1_collectorjl116_speakerjl2193_93_8_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set1_collectorjl115_speakerjl2311_99_8_s1", "dataset": "v1_follow", "ok": false, "reason": "C,B: standard가 에 못 알아볼로 시작, target에 오랜만에 조카를 본게 추가"}
+{"id": "st_set1_collectorjl116_speakerjl850_100_7_s1", "dataset": "v1_follow", "ok": false, "reason": "B: target에 눈물이 나고 추가"}
+{"id": "st_set1_collectorjl115_speakerjl2372_101_6_s1", "dataset": "v1_follow", "ok": false, "reason": "C,B: standard가 이 살았는데로 시작, target에 자슥들 때문에 열심히 추가"}
+{"id": "st_set1_collectorjl121_speakerjl1057_102_7_s1", "dataset": "v1_follow", "ok": false, "reason": "A: standard에 못 챈 (못 챙긴)"}
+{"id": "st_set1_collectorjl116_speakerjl1215_107_9_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set1_collectorjl115_speakerjl2208_10_6_s1", "dataset": "v1_follow", "ok": false, "reason": "B: standard 웬 고생이 났대, target 이게 왜 고장이 난디"}
+{"id": "st_set1_collectorjl116_speakerjl1215_110_8_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set1_collectorjl116_speakerjl642_111_8_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set1_collectorjl106_speakerjl3599_17_6_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set1_collectorjl121_speakerjl2800_23_6_s1", "dataset": "v1_follow", "ok": false, "reason": "A,B: standard 영전 사진(영정), 찍을래요와 찍을란가? 서술과 의문 다름"}
+{"id": "st_set1_collectorjl116_speakerjl1349_28_8_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set1_collectorjl116_speakerjl642_2_5_s1", "dataset": "v1_follow", "ok": false, "reason": "A: standard 애초, target 당최"}
+{"id": "st_set1_collectorjl116_speakerjl2009_30_10_s1", "dataset": "v1_follow", "ok": false, "reason": "B: standard 저녁에 잘 먹을만해요, target 엊저녁에 잔 먹을 만한가? 의문"}
+{"id": "st_set1_collectorjl116_speakerjl1254_32_11_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set1_collectorjl115_speakerjl2149_33_11_s1", "dataset": "v1_follow", "ok": false, "reason": "B: standard 어쩌다가 아플, target 어깨가 아픈"}
+{"id": "st_set1_collectorjl115_speakerjl1063_35_9_s1", "dataset": "v1_follow", "ok": false, "reason": "A: standard 난 풀리면 (날 풀리면)"}
+{"id": "st_set1_collectorjl115_speakerjl1394_42_7_s1", "dataset": "v1_follow", "ok": false, "reason": "A,B: standard 화동, target 하동"}
+{"id": "st_set1_collectorjl116_speakerjl1254_55_14_s1", "dataset": "v1_follow", "ok": false, "reason": "A,B: standard 두고, 많아 난장에서 (target 둘 다, 많이 난닥 해서)"}
+{"id": "st_set1_collectorjl106_speakerjl3599_56_9_s1", "dataset": "v1_follow", "ok": false, "reason": "A,B: standard에 사투리 뜨당께, target 그랬당께"}
+{"id": "st_set1_collectorjl116_speakerjl2132_60_10_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set1_collectorjl116_speakerjl2132_6_9_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set1_collectorjl106_speakerjl3546_118_11_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set3_collectorjl77_speakerjl3064_88_10_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set2_collectorjl158_speakerjl2638_40_8_s1", "dataset": "v1_follow", "ok": false, "reason": "A:S '다슬'은 '다들' 오기"}
+{"id": "st_set1_collectorjl212_speakerjl2555_46_6_s1", "dataset": "v1_follow", "ok": false, "reason": "A/C:S '다행이래야 쓴' 방언/미완, T 의문문"}
+{"id": "st_set3_collectorjl45_speakerjl578_8_13_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set3_collectorjl128_speakerjl788_14_31_s3", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set3_collectorjl93_speakerjl380_84_10_s1", "dataset": "v1_follow", "ok": false, "reason": "A:S 비문 말더듬 '몰랐는 몰랐지만'"}
+{"id": "st_set2_collectorjl94_speakerjl605_45_8_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set1_collectorjl140_speakerjl2832_39_13_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set1_collectorjl143_speakerjl2815_62_4_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set2_collectorjl73_speakerjl1113_95_7_s1", "dataset": "v1_follow", "ok": false, "reason": "A/B:S '시방이'(방언·오청) vs T '사방이'"}
+{"id": "st_set2_collectorjl128_speakerjl2763_87_9_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set1_collectorjl93_speakerjl3089_112_9_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set1_collectorjl140_speakerjl3006_68_7_s1", "dataset": "v1_follow", "ok": false, "reason": "B:S '이런 식'/'일 할 줄만' vs T '그런 식'/'일만 할 줄', S '알구'"}
+{"id": "st_set1_collectorjl77_speakerjl2729_50_12_s1", "dataset": "v1_follow", "ok": false, "reason": "A/B:S '딱 장사','나서야 딱' vs T '떡장사','나가서 떡'"}
+{"id": "st_set3_collectorjl128_speakerjl788_24_50_s4", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set3_collectorjl45_speakerjl157_21_36_s4", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set1_collectorjl77_speakerjl1985_86_7_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set3_collectorjl93_speakerjl676_63_8_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set2_collectorjl121_speakerjl957_5_8_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set1_collectorjl143_speakerjl2253_72_8_s1", "dataset": "v1_follow", "ok": false, "reason": "A/B:S '나둬 버리고','한 개' vs T '한 대를 놔두고'"}
+{"id": "st_set2_collectorjl93_speakerjl2990_93_12_s1", "dataset": "v1_follow", "ok": false, "reason": "A:S 오청 '무서운 곳이 받아라','새벽 울 때'"}
+{"id": "st_set2_collectorjl92_speakerjl342_104_14_s1", "dataset": "v1_follow", "ok": false, "reason": "A/B:S '고개까저' 오타, 평서문 vs T 의문문"}
+{"id": "st_set2_collectorjl186_speakerjl2771_32_9_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set1_collectorjl73_speakerjl349_4_6_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set2_collectorjl141_speakerjl2044_69_9_s1", "dataset": "v1_follow", "ok": false, "reason": "B:T '별로' 누락, '누워만' 추가"}
+{"id": "st_set2_collectorjl73_speakerjl1581_60_9_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set1_collectorjl93_speakerjl2998_76_6_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set1_collectorjl97_speakerjl628_89_7_s1", "dataset": "v1_follow", "ok": false, "reason": "A/B:S '마믈을' 오타, T '나는' 추가"}
+{"id": "st_set1_collectorjl186_speakerjl2562_57_13_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set3_collectorjl95_speakerjl445_92_6_s1", "dataset": "v1_follow", "ok": false, "reason": "A:S '그어놓아야야' 오타"}
+{"id": "st_set1_collectorjl140_speakerjl2623_40_8_s1", "dataset": "v1_follow", "ok": false, "reason": "A/C:S '추가' (배추가) 잘림"}
+{"id": "st_set3_collectorjl95_speakerjl445_61_6_s1", "dataset": "v1_follow", "ok": false, "reason": "A:S 띄어쓰기 '미끄러우 니까', T '조심해야 요' 비문"}
+{"id": "st_set3_collectorjl129_speakerjl914_42_9_s1", "dataset": "v1_follow", "ok": false, "reason": "A:S '몰 한번' 오청"}
+{"id": "st_set1_collectorjl94_speakerjl361_84_8_s1", "dataset": "v1_follow", "ok": false, "reason": "B:T '어디 가려고 하지' 추가"}
+{"id": "st_set1_collectorjl73_speakerjl1464_0_6_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set1_collectorjl73_speakerjl1200_11_10_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set3_collectorjl128_speakerjl788_14_31_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set2_collectorjl94_speakerjl996_73_7_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set3_collectorjl94_speakerjl446_12_6_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set2_collectorjl139_speakerjl1959_55_9_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set1_collectorjl77_speakerjl1366_29_8_s1", "dataset": "v1_follow", "ok": false, "reason": "A:S '풀똥','온 약' vs T '물똥','뭔 약'"}
+{"id": "st_set3_collectorjl45_speakerjl157_21_36_s2", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set3_collectorjl128_speakerjl788_24_50_s5", "dataset": "v1_follow", "ok": false, "reason": "A:S '어쩌' 잘린 어절"}
+{"id": "st_set2_collectorjl92_speakerjl342_20_17_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set2_collectorjl141_speakerjl2044_49_6_s1", "dataset": "v1_follow", "ok": false, "reason": "B:S '자네들 이 나이' vs T '자네도 내 나이', 어미 차이"}
+{"id": "st_set3_collectorjl128_speakerjl1423_44_9_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set2_collectorjl47_speakerjl381_92_7_s1", "dataset": "v1_follow", "ok": false, "reason": "A:S '할머','나물' vs T '할멈','나무'"}
+{"id": "st_set2_collectorjl139_speakerjl1976_67_6_s1", "dataset": "v1_follow", "ok": false, "reason": "A:S '모 두' 띄어쓰기 오류"}
+{"id": "st_set3_collectorjl94_speakerjl404_6_9_s1", "dataset": "v1_follow", "ok": false, "reason": "A:S/T 오청 '까다 가면 잡밥을 절까', 띄어쓰기 오류"}
+{"id": "st_set1_collectorjl143_speakerjl2876_26_5_s1", "dataset": "v1_follow", "ok": false, "reason": "B:T '한 잔만' 추가"}
+{"id": "st_set3_collectorjl20_speakerjl218_37_15_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set3_collectorjl95_speakerjl445_90_8_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set1_collectorjl143_speakerjl2819_5_12_s1", "dataset": "v1_follow", "ok": false, "reason": "A/B:S '서방' vs T '시방', 시제/의문 차이"}
+{"id": "st_set2_collectorjl122_speakerjl1044_43_8_s1", "dataset": "v1_follow", "ok": false, "reason": "A/B:S '지읍시다' 오타, T '새로' 변경"}
+{"id": "st_set1_collectorjl158_speakerjl2906_78_12_s1", "dataset": "v1_follow", "ok": false, "reason": "B:T '아이고' 누락"}
+{"id": "st_set2_collectorjl93_speakerjl398_102_8_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set1_collectorjl154_speakerjl2335_77_14_s1", "dataset": "v1_follow", "ok": false, "reason": "B:T 내용 변경 '동네에서 잔치를 해서'"}
+{"id": "st_set1_collectorjl151_speakerjl2588_34_11_s1", "dataset": "v1_follow", "ok": false, "reason": "A:S '이제','빨다가','실긋공이' 오청 vs T '어제','빻다가','절굿공이'"}
+{"id": "st_set1_collectorjl151_speakerjl2897_4_4_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set2_collectorjl134_speakerjl1107_50_17_s1", "dataset": "v1_follow", "ok": false, "reason": "A/B:S '핧아야' 오타, '손주들 손' vs T '손지들 좀'"}
+{"id": "st_set2_collectorjl73_speakerjl2013_98_8_s1", "dataset": "v1_follow", "ok": false, "reason": "A:S '그래서','들어서는' vs T '그래도','늙어서는'"}
+{"id": "st_set1_collectorjl73_speakerjl1464_59_18_s1", "dataset": "v1_follow", "ok": false, "reason": "A:S '품싹' 오타"}
+{"id": "st_set3_collectorjl95_speakerjl505_49_10_s1", "dataset": "v1_follow", "ok": false, "reason": "A:S '더세요' 오타(덜하세요)"}
+{"id": "st_set2_collectorjl128_speakerjl1465_99_9_s1", "dataset": "v1_follow", "ok": false, "reason": "B:S 반복 '직장을 오래' T에서 삭제"}
+{"id": "st_set3_collectorjl93_speakerjl676_110_6_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set1_collectorjl93_speakerjl397_21_10_s1", "dataset": "v1_follow", "ok": false, "reason": "D:S 마스크 #이름#"}
+{"id": "st_set3_collectorjl45_speakerjl578_29_18_s2", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set3_collectorjl94_speakerjl446_78_7_s1", "dataset": "v1_follow", "ok": false, "reason": "B:S 반복 '마당에 마당에' T에서 삭제"}
+{"id": "st_set3_collectorjl129_speakerjl1806_9_10_s1", "dataset": "v1_follow", "ok": true, "reason": ""}
+{"id": "st_set1_collectorjl47_speakerjl3083_95_8_s1", "dataset": "v1_follow", "ok": false, "reason": "A:S '자' vs T '혼자'"}
+{"id": "say_set1_collectorjl115_speakerjl558_0_0_55_s6", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl245_17_0_63_s4", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl1394_5_6_30_s2", "dataset": "v1_qa", "ok": false, "reason": "A: '도금이 아니고' 오인식 추정, 의미 불명"}
+{"id": "say_set1_collectorjl106_speakerjl770_2_0_63_s4", "dataset": "v1_qa", "ok": false, "reason": "C: '있습니'로 단어 중간에 끊김"}
+{"id": "say_set1_collectorjl115_speakerjl292_21_3_162_s7", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl364_17_2_69_s4", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl104_speakerjl501_23_1_36_s3", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl102_speakerjl1516_1_1_1_53_s3", "dataset": "v1_qa", "ok": false, "reason": "A: standard에 '펜티칠'(페인트칠) 비표준"}
+{"id": "say_set1_collectorjl115_speakerjl303_7_0_59_s3", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl364_37_0_63_s4", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl1394_4_19_32_s4", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl102_speakerjl1516_2_0_4_50_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl116_speakerjl705_27_2_9_s3", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl117_speakerjl497_3_3_20_s3", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl116_speakerjl2162_10_1_10_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl530_13_0_57_s3", "dataset": "v1_qa", "ok": false, "reason": "A: standard에 '아팠어야', '아펐다' 등 사투리/오기, '저기지 한' 의미 불명"}
+{"id": "say_set1_collectorjl116_speakerjl2034_62_0_21_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl514_63_2_46_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl102_speakerjl1494_1_1_1_39_s6", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl2093_36_0_26_s6", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl1182_1_5_47_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl530_36_1_33_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl596_23_1_27_s3", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl596_10_0_41_s4", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl102_speakerjl614_25_2_37_s3", "dataset": "v1_qa", "ok": false, "reason": "A: '좋아할 따를 리도' 오인식/비문"}
+{"id": "say_set1_collectorjl116_speakerjl1215_76_1_11_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl116_speakerjl392_22_0_7_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl1182_1_12_134_s3", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl308_42_0_28_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl770_25_0_69_s5", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl104_speakerjl436_34_0_26_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl3774_52_0_57_s6", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl435_1_1_31_s2", "dataset": "v1_qa", "ok": false, "reason": "A: 지명 '인호동' 오기(인후동)"}
+{"id": "say_set1_collectorjl115_speakerjl514_22_5_30_s3", "dataset": "v1_qa", "ok": false, "reason": "A: standard에 '할라', '같앴으면' 등 사투리/오기, 문장 혼란"}
+{"id": "say_set1_collectorjl116_speakerjl2034_60_0_17_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl370_20_1_18_s4", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl104_speakerjl3122_0_0_9_36_s6", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl116_speakerjl2235_2_0_19_s3", "dataset": "v1_qa", "ok": false, "reason": "C: '니가 나서 아저씨 농협이 다인데' 의미 불명"}
+{"id": "say_set1_collectorjl106_speakerjl435_39_0_33_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl370_10_1_61_s7", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl102_speakerjl1516_0_0_9_30_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl514_0_2_15_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl292_36_14_39_s5", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl292_63_0_33_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl116_speakerjl1002_8_0_29_s3", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl426_22_0_59_s6", "dataset": "v1_qa", "ok": false, "reason": "C: '주사를 라고' 단어 누락으로 비문"}
+{"id": "say_set1_collectorjl116_speakerjl286_58_0_25_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl644_10_0_47_s2", "dataset": "v1_qa", "ok": false, "reason": "C: '살 다 큰평수는 가다' 반복/비문"}
+{"id": "say_set1_collectorjl106_speakerjl426_26_0_49_s9", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl458_3_0_25_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl102_speakerjl1195_8_0_31_s2", "dataset": "v1_qa", "ok": false, "reason": "A: standard에 '아녀', '살라니까' 사투리"}
+{"id": "say_set1_collectorjl106_speakerjl321_23_0_20_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl644_10_1_63_s11", "dataset": "v1_qa", "ok": false, "reason": "C: '아파트다고', '너희들 다 공개해' 의미 불명"}
+{"id": "say_set1_collectorjl115_speakerjl3773_61_2_48_s9", "dataset": "v1_qa", "ok": false, "reason": "A: standard에 '거시기하고', '폐백이 잘해줘서' 의미 불명"}
+{"id": "say_set1_collectorjl106_speakerjl458_8_0_48_s3", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl644_19_0_12_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl770_18_0_55_s1", "dataset": "v1_qa", "ok": false, "reason": "C: 문장 앞부분 잘림('같은 경우는')"}
+{"id": "say_set1_collectorjl106_speakerjl770_24_0_48_s5", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl766_22_0_50_s2", "dataset": "v1_qa", "ok": false, "reason": "D: 차이가 '별루', '해고' 등 표기 잡음 위주"}
+{"id": "say_set1_collectorjl116_speakerjl2162_27_1_10_s4", "dataset": "v1_qa", "ok": false, "reason": "C: '무 꿈이' 의미 불명"}
+{"id": "say_set1_collectorjl102_speakerjl1494_1_0_7_45_s2", "dataset": "v1_qa", "ok": false, "reason": "A: '아를 할머니께서' 오인식"}
+{"id": "say_set1_collectorjl116_speakerjl374_51_0_36_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl530_36_10_39_s5", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl296_25_3_43_s3", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl104_speakerjl1194_0_0_9_36_s6", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl102_speakerjl1516_2_0_9_39_s5", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl116_speakerjl705_16_1_16_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl558_2_0_81_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl116_speakerjl2193_10_0_48_s4", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl104_speakerjl494_34_2_39_s4", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl116_speakerjl1002_31_0_12_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl102_speakerjl1516_0_0_1_52_s6", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl482_13_0_142_s4", "dataset": "v1_qa", "ok": false, "reason": "A: '에스비아' 오인식 고유명 추정"}
+{"id": "say_set1_collectorjl102_speakerjl645_3_0_78_s2", "dataset": "v1_qa", "ok": false, "reason": "A: standard에 '부추와' 오타"}
+{"id": "say_set1_collectorjl115_speakerjl514_21_1_78_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl630_45_1_20_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl102_speakerjl614_1_0_62_s5", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl116_speakerjl2162_22_0_30_s2", "dataset": "v1_qa", "ok": false, "reason": "A: standard에 '시방', '거시기' 사투리, 문장 불명확"}
+{"id": "say_set1_collectorjl116_speakerjl2034_18_0_29_s2", "dataset": "v1_qa", "ok": false, "reason": "D: '비울 때도 있다 오고' 비문, 차이 대부분 표기 잡음"}
+{"id": "say_set1_collectorjl116_speakerjl3129_53_0_12_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl116_speakerjl2034_56_0_63_s4", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl1076_0_4_21_s3", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl530_21_1_60_s1", "dataset": "v1_qa", "ok": false, "reason": "C: '부추 밭이 몇 박스씩 펴' 의미 불명"}
+{"id": "say_set1_collectorjl115_speakerjl292_21_1_43_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl644_5_1_36_s3", "dataset": "v1_qa", "ok": false, "reason": "A: '겉옷도 굽이 있는 거 신어야' 오인식"}
+{"id": "say_set1_collectorjl106_speakerjl364_9_2_45_s6", "dataset": "v1_qa", "ok": false, "reason": "C: '어버이날할 때 엄마 할 때' 등 반복/비문"}
+{"id": "say_set1_collectorjl116_speakerjl2162_47_0_28_s1", "dataset": "v1_qa", "ok": false, "reason": "A: standard에 '비어갖고', '지계' 사투리, 의미 불명"}
+{"id": "say_set1_collectorjl106_speakerjl370_24_0_27_s1", "dataset": "v1_qa", "ok": false, "reason": "A: standard에 '묵어갖고' 사투리"}
+{"id": "say_set1_collectorjl102_speakerjl1516_2_0_1_53_s3", "dataset": "v1_qa", "ok": false, "reason": "A: standard에 '넘들한테' 사투리, 앞부분 잘림"}
+{"id": "say_set1_collectorjl115_speakerjl558_16_2_14_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl116_speakerjl2034_28_0_43_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl435_14_0_51_s2", "dataset": "v1_qa", "ok": false, "reason": "B: '이삼 년' vs '이삼 십' 내용 불일치, standard 오타"}
+{"id": "say_set1_collectorjl116_speakerjl705_38_0_19_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl1076_4_1_56_s4", "dataset": "v1_qa", "ok": false, "reason": "A: standard에 '집가 있어' 사투리, '여여여'"}
+{"id": "say_set1_collectorjl115_speakerjl530_81_3_63_s6", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl435_30_1_92_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl102_speakerjl371_3_0_67_s4", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl102_speakerjl1516_4_0_6_35_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl2093_36_4_11_s2", "dataset": "v1_qa", "ok": false, "reason": "A: standard에 '그런게' 사투리"}
+{"id": "say_set1_collectorjl116_speakerjl1215_25_0_12_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl2093_7_2_13_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl116_speakerjl1254_62_0_13_s2", "dataset": "v1_qa", "ok": false, "reason": "A: standard에 '거시기' 사투리"}
+{"id": "say_set1_collectorjl102_speakerjl331_10_0_27_s2", "dataset": "v1_qa", "ok": false, "reason": "B: '제 때' vs '새 때' 불일치"}
+{"id": "say_set1_collectorjl115_speakerjl1082_52_0_57_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl116_speakerjl1461_29_0_17_s1", "dataset": "v1_qa", "ok": false, "reason": "C: 문장 앞부분 잘림('때 이제')"}
+{"id": "say_set1_collectorjl106_speakerjl482_24_0_47_s5", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl104_speakerjl276_30_0_102_s8", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl435_5_0_50_s4", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl104_speakerjl501_2_2_41_s2", "dataset": "v1_qa", "ok": false, "reason": "C: '뽑을 때 돼서 못 벨 때', '벼러버리면' 의미 불명"}
+{"id": "say_set1_collectorjl106_speakerjl758_1_0_42_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl104_speakerjl436_12_1_13_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl530_13_1_39_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl644_3_0_56_s9", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl104_speakerjl436_45_1_21_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl244_2_2_64_s2", "dataset": "v1_qa", "ok": false, "reason": "C: '근데 모르게 그쪽은' 비문"}
+{"id": "say_set1_collectorjl102_speakerjl1516_0_0_5_55_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl104_speakerjl1194_2_0_2_60_s6", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl3635_1_2_2_52_s5", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl435_20_0_105_s4", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl116_speakerjl1002_9_0_39_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl2093_28_1_30_s6", "dataset": "v1_qa", "ok": false, "reason": "A: '맘 묻지도 안 보고' 오기, 앞부분 잘림"}
+{"id": "say_set1_collectorjl106_speakerjl435_34_1_149_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl104_speakerjl436_54_3_16_s1", "dataset": "v1_qa", "ok": false, "reason": "C: '딸은 다 내가 부모지마는 할머니 할아버지 해가지고도' 의미 불명"}
+{"id": "say_set1_collectorjl115_speakerjl292_81_5_30_s2", "dataset": "v1_qa", "ok": false, "reason": "C: '먹'으로 단어 중간에 끊김"}
+{"id": "say_set1_collectorjl117_speakerjl274_18_0_36_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl102_speakerjl614_4_1_24_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl283_61_1_45_s6", "dataset": "v1_qa", "ok": false, "reason": "C: '집 까지가지' 의미 불명"}
+{"id": "say_set1_collectorjl116_speakerjl2110_36_0_14_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl116_speakerjl842_16_0_8_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl245_21_0_88_s7", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl3773_1_2_58_s3", "dataset": "v1_qa", "ok": false, "reason": "C: '청소기가 막 또 치고 나면 또 들어야' 의미 불명"}
+{"id": "say_set1_collectorjl106_speakerjl770_23_3_19_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl245_27_0_129_s5", "dataset": "v1_qa", "ok": false, "reason": "A: standard에 '훔치서', '쳐다라' 오기, T와 불일치"}
+{"id": "say_set1_collectorjl116_speakerjl1002_74_0_13_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl458_2_3_24_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl102_speakerjl614_4_0_26_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl307_48_0_47_s2", "dataset": "v1_qa", "ok": false, "reason": "D: 차이 대부분 '이케/그양/돼어서' 표기 잡음"}
+{"id": "say_set1_collectorjl106_speakerjl435_26_0_54_s3", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl644_25_0_37_s2", "dataset": "v1_qa", "ok": false, "reason": "C: '하겠어 않지', '제 사 찾아가서' 등 비문"}
+{"id": "say_set1_collectorjl115_speakerjl514_22_6_40_s6", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl102_speakerjl1516_0_0_7_55_s3", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl435_31_0_99_s4", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl104_speakerjl436_16_0_24_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl116_speakerjl1002_22_0_23_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl2093_4_6_14_s3", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl104_speakerjl3122_0_0_11_53_s5", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl116_speakerjl2110_58_0_10_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl102_speakerjl1494_2_0_1_32_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl1076_36_1_18_s2", "dataset": "v1_qa", "ok": false, "reason": "C: '상관이 아니 그러니까' 비문"}
+{"id": "say_set1_collectorjl115_speakerjl283_0_2_14_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl116_speakerjl2162_59_0_40_s3", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl104_speakerjl1194_2_0_4_55_s2", "dataset": "v1_qa", "ok": false, "reason": "C: '교직에서 살아났기 때문에 그 저기가 있 있어서' 의미 불명"}
+{"id": "say_set1_collectorjl106_speakerjl244_5_1_46_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl558_75_0_31_s2", "dataset": "v1_qa", "ok": false, "reason": "C: '그분은 안 하고 설거지는 음식을 안 씻고' 의미 불명"}
+{"id": "say_set1_collectorjl115_speakerjl1076_30_1_43_s2", "dataset": "v1_qa", "ok": false, "reason": "C: '문에다 찌 갖고 이봐' 의미 불명"}
+{"id": "say_set1_collectorjl115_speakerjl966_1_2_4_38_s5", "dataset": "v1_qa", "ok": false, "reason": "A: standard에 '놔 눌라냐' 사투리, '반 정도 넣어놓고' 의미 불명"}
+{"id": "say_set1_collectorjl106_speakerjl567_44_1_35_s4", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl435_3_0_46_s4", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl435_37_0_180_s1", "dataset": "v1_qa", "ok": false, "reason": "D: T 끝 '소식'(솔직히) 오기"}
+{"id": "say_set1_collectorjl115_speakerjl2093_36_7_10_s1", "dataset": "v1_qa", "ok": false, "reason": "A: standard에 '그런게'(그러니까) 사투리"}
+{"id": "say_set1_collectorjl115_speakerjl530_13_3_12_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl116_speakerjl2034_3_0_24_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl596_41_2_18_s1", "dataset": "v1_qa", "ok": false, "reason": "C: '입기는 시키기 입히기 시킬 텐데' 등 비문"}
+{"id": "say_set1_collectorjl104_speakerjl276_7_1_60_s3", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl482_23_3_18_s3", "dataset": "v1_qa", "ok": false, "reason": "A: '얼마전게' 오기/의미 불명"}
+{"id": "say_set1_collectorjl116_speakerjl2162_5_0_25_s4", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl1076_3_2_15_s2", "dataset": "v1_qa", "ok": false, "reason": "A: standard에 '거시기' 사투리"}
+{"id": "say_set1_collectorjl115_speakerjl307_21_1_35_s3", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl116_speakerjl693_46_0_8_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl116_speakerjl2235_14_0_25_s2", "dataset": "v1_qa", "ok": false, "reason": "C: '조금 나섰다 하는 놈 있고' 등 의미 불명"}
+{"id": "say_set1_collectorjl106_speakerjl321_17_0_132_s3", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl370_1_3_33_s4", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl116_speakerjl2162_31_0_37_s3", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl102_speakerjl1516_2_0_7_50_s3", "dataset": "v1_qa", "ok": false, "reason": "A: '뽀슬 각이' 오인식"}
+{"id": "say_set1_collectorjl106_speakerjl596_52_1_25_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl644_39_0_15_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl2093_36_13_18_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl435_30_0_61_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl1076_52_2_48_s3", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl283_7_1_17_s1", "dataset": "v1_qa", "ok": false, "reason": "A: '형 이제 떤 조카들' 오기"}
+{"id": "say_set1_collectorjl115_speakerjl2093_6_0_14_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl3773_52_0_15_s3", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl2093_0_2_31_s3", "dataset": "v1_qa", "ok": false, "reason": "C: '뭐잇', '모는' 의미 불명"}
+{"id": "say_set1_collectorjl106_speakerjl245_24_0_39_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl116_speakerjl2110_5_0_16_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl482_20_1_43_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl116_speakerjl655_38_0_14_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl558_36_2_31_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl2093_23_0_14_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl116_speakerjl2443_14_0_6_s1", "dataset": "v1_qa", "ok": false, "reason": "A: standard에 '다녀야제' 사투리"}
+{"id": "say_set1_collectorjl104_speakerjl276_18_0_148_s5", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl514_6_0_15_s3", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl102_speakerjl614_21_0_22_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl3773_36_2_19_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl104_speakerjl276_2_3_35_s1", "dataset": "v1_qa", "ok": false, "reason": "A: '고추 보정에' 오인식 추정"}
+{"id": "say_set1_collectorjl106_speakerjl435_2_1_30_s2", "dataset": "v1_qa", "ok": false, "reason": "A: standard에 '거시기' 사투리"}
+{"id": "say_set1_collectorjl115_speakerjl3773_7_1_16_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl3635_1_2_4_38_s5", "dataset": "v1_qa", "ok": false, "reason": "A: standard에 '놔 눌라냐' 사투리, '반 정도 넣어놓고' 의미 불명"}
+{"id": "say_set1_collectorjl115_speakerjl558_70_0_44_s4", "dataset": "v1_qa", "ok": false, "reason": "A: standard에 '더즈아', '상간응게' 사투리/오기"}
+{"id": "say_set1_collectorjl104_speakerjl436_46_1_31_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl1076_1_2_58_s6", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl426_5_1_47_s4", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl104_speakerjl1194_0_0_11_53_s5", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl1076_9_2_38_s3", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl106_speakerjl435_22_0_92_s4", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl3773_30_1_43_s4", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl116_speakerjl2193_4_0_17_s2", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl102_speakerjl1516_2_0_10_56_s1", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "say_set1_collectorjl115_speakerjl558_82_0_34_s3", "dataset": "v1_qa", "ok": false, "reason": "A: standard에 '쌩사로', '거시기' 사투리/의미 불명"}
+{"id": "say_set1_collectorjl115_speakerjl303_13_1_62_s3", "dataset": "v1_qa", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_7_5_107_s11", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl116_speakerjl1229_speakerjl1230_18_0_65_s3", "dataset": "v1_talk", "ok": false, "reason": "C: '해가 씹피지' 등 의미 불명확, T 오타"}
+{"id": "talk_set1_collectorjl115_speakerjl2504_speakerjl2505_1_1_35_s2", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2504_speakerjl2505_0_5_133_s4", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '신책','방아전','전하동' 등 오인식 단어"}
+{"id": "talk_set1_collectorjl104_speakerjl431_speakerjl432_0_0_205_s10", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl695_speakerjl696_6_1_159_s16", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2341_speakerjl2342_0_6_7_116_s8", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 사투리 '눌러 쌓길래','죽을라고'"}
+{"id": "talk_set1_collectorjl115_speakerjl561_speakerjl562_2_0_114_s2", "dataset": "v1_talk", "ok": false, "reason": "A: '흥상교','신평교 사상','신평도' 등 지명 오류"}
+{"id": "talk_set1_collectorjl128_speakerjl1863_speakerjl1864_6_1_112_s2", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2341_speakerjl2342_0_6_6_117_s7", "dataset": "v1_talk", "ok": false, "reason": "C: '척 하자','다지기로','낫네' 등 의미 불명"}
+{"id": "talk_set1_collectorjl115_speakerjl2341_speakerjl2342_0_12_3_116_s5", "dataset": "v1_talk", "ok": false, "reason": "A: '명타' 오인식, 홍시/홍수 불일치"}
+{"id": "talk_set1_collectorjl121_speakerjl2747_speakerjl2748_12_5_94_s6", "dataset": "v1_talk", "ok": false, "reason": "A: standard '병밭' 의미 불명"}
+{"id": "talk_set1_collectorjl116_speakerjl1229_speakerjl1230_22_0_39_s2", "dataset": "v1_talk", "ok": false, "reason": "C: 문장 미완결 조각"}
+{"id": "talk_set1_collectorjl128_speakerjl2643_speakerjl2644_14_0_80_s2", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl128_speakerjl2643_speakerjl2644_13_0_82_s1", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2438_speakerjl2439_0_4_16_43_s5", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2266_speakerjl2267_0_0_20_118_s4", "dataset": "v1_talk", "ok": false, "reason": "A: '공사래도 아무라래도','족하니' 등 오인식"}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_3_2_21_s1", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_0_1_106_s4", "dataset": "v1_talk", "ok": false, "reason": "C: '인생에 속이고 못하니까' 의미 불명"}
+{"id": "talk_set1_collectorjl124_speakerjl1257_speakerjl1258_6_0_149_s12", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2962_speakerjl2963_4_2_68_s1", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl124_speakerjl1531_speakerjl1532_3_0_140_s1", "dataset": "v1_talk", "ok": false, "reason": "A: '겨울에 열리면' 오인식"}
+{"id": "talk_set1_collectorjl116_speakerjl1010_speakerjl1011_18_0_22_s2", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl116_speakerjl701_speakerjl702_22_0_57_s12", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl104_speakerjl431_speakerjl432_3_1_93_s9", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl104_speakerjl1192_speakerjl1193_1_1_3_52_s3", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl116_speakerjl1229_speakerjl1230_1_0_119_s20", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl128_speakerjl2643_speakerjl2644_4_0_86_s4", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl128_speakerjl2643_speakerjl2644_6_1_61_s8", "dataset": "v1_talk", "ok": false, "reason": "A: '많아기는 많아 대요' 비문"}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_15_0_114_s8", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '행구지도','슬쪄서','헹겼어' 비표준"}
+{"id": "talk_set1_collectorjl121_speakerjl2962_speakerjl2963_15_4_156_s5", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_1_4_118_s7", "dataset": "v1_talk", "ok": false, "reason": "C: '논을 ... 앞에도 둘이 먹었어' 의미 불명"}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_13_1_70_s9", "dataset": "v1_talk", "ok": false, "reason": "C: '떨어지는 살 생각은 신으고는' 등 비문"}
+{"id": "talk_set1_collectorjl115_speakerjl2125_speakerjl2126_19_0_3_111_s9", "dataset": "v1_talk", "ok": false, "reason": "C: '농사짓지 없으면','가들 못해' 비문"}
+{"id": "talk_set1_collectorjl116_speakerjl701_speakerjl702_15_2_10_s1", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_11_0_51_s7", "dataset": "v1_talk", "ok": false, "reason": "A: '애로에다' 오인식(엘리베이터)"}
+{"id": "talk_set1_collectorjl124_speakerjl1531_speakerjl1532_2_0_32_s4", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2341_speakerjl2342_0_8_3_119_s7", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl104_speakerjl431_speakerjl432_8_1_98_s2", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl116_speakerjl701_speakerjl702_3_5_4_s1", "dataset": "v1_talk", "ok": false, "reason": "A: '안방에 안고' 오인식"}
+{"id": "talk_set1_collectorjl121_speakerjl2962_speakerjl2963_10_2_71_s3", "dataset": "v1_talk", "ok": false, "reason": "C: '얼마나 긁어볼라 여기서 심으려고' 의미 불명"}
+{"id": "talk_set1_collectorjl128_speakerjl2643_speakerjl2644_7_0_115_s6", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl116_speakerjl1010_speakerjl1011_3_0_24_s3", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2341_speakerjl2342_0_8_16_71_s3", "dataset": "v1_talk", "ok": false, "reason": "C: '내 버리 지','뭐한다고/뭔디다가' 불일치·비문"}
+{"id": "talk_set1_collectorjl122_speakerjl718_speakerjl719_7_0_122_s3", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_14_1_67_s1", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '뭣하도' 비표준"}
+{"id": "talk_set1_collectorjl115_speakerjl2405_speakerjl2406_4_0_70_s11", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2504_speakerjl2505_0_11_0_119_s12", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2266_speakerjl2267_0_4_1_120_s12", "dataset": "v1_talk", "ok": false, "reason": "A: '복 벗으라고' 오인식, 나가지도/나가보도 불일치"}
+{"id": "talk_set1_collectorjl116_speakerjl636_speakerjl637_21_0_68_s7", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2711_speakerjl2712_21_2_49_s1", "dataset": "v1_talk", "ok": false, "reason": "A: 지명 '고아도' 오기(고하도)"}
+{"id": "talk_set1_collectorjl104_speakerjl431_speakerjl432_2_0_215_s4", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2125_speakerjl2126_8_0_2_88_s1", "dataset": "v1_talk", "ok": false, "reason": "B: '신세만 지면' vs '신세만 주면' 불일치"}
+{"id": "talk_set1_collectorjl115_speakerjl2186_speakerjl2187_0_2_88_s3", "dataset": "v1_talk", "ok": false, "reason": "B: '거시기할 때' vs '저식할 때' 불일치"}
+{"id": "talk_set1_collectorjl104_speakerjl431_speakerjl432_1_0_200_s11", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl116_speakerjl633_speakerjl634_2_0_121_s7", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_10_0_100_s8", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl897_speakerjl898_7_0_54_s2", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl128_speakerjl1568_speakerjl1569_8_0_189_s3", "dataset": "v1_talk", "ok": false, "reason": "A: '우따 하다 보면' 의미 불명"}
+{"id": "talk_set1_collectorjl115_speakerjl2266_speakerjl2267_0_1_1_121_s10", "dataset": "v1_talk", "ok": false, "reason": "C: '네 명 년 하나 내 년 하나' 등 비문"}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_8_2_111_s3", "dataset": "v1_talk", "ok": false, "reason": "A: '무신지라' 오인식"}
+{"id": "talk_set1_collectorjl115_speakerjl2405_speakerjl2406_16_3_9_s1", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_7_3_93_s10", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '면에하시고','넘 집' 비표준"}
+{"id": "talk_set1_collectorjl128_speakerjl1568_speakerjl1569_7_0_132_s1", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '돌아온디','겨을에가','그러죠잉' 사투리"}
+{"id": "talk_set1_collectorjl128_speakerjl2563_speakerjl2564_16_2_65_s2", "dataset": "v1_talk", "ok": false, "reason": "C: '나하고 우리 막둥이 아들 됐어' 의미 불명"}
+{"id": "talk_set1_collectorjl115_speakerjl2125_speakerjl2126_19_0_5_117_s19", "dataset": "v1_talk", "ok": false, "reason": "C: '얼마나 아프' 중간 절단"}
+{"id": "talk_set1_collectorjl116_speakerjl1010_speakerjl1011_13_0_31_s5", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '따러서' 사투리"}
+{"id": "talk_set1_collectorjl121_speakerjl2962_speakerjl2963_15_3_120_s3", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl124_speakerjl1302_speakerjl1303_9_0_79_s3", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl128_speakerjl1568_speakerjl1569_10_0_62_s3", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl116_speakerjl1229_speakerjl1230_9_0_85_s7", "dataset": "v1_talk", "ok": false, "reason": "A: '수실 때' 의미 불명 단어"}
+{"id": "talk_set1_collectorjl115_speakerjl2504_speakerjl2505_0_2_4_75_s6", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 잔여 '께'"}
+{"id": "talk_set1_collectorjl128_speakerjl1863_speakerjl1864_2_0_70_s4", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl124_speakerjl1257_speakerjl1258_5_0_130_s5", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl897_speakerjl898_14_0_51_s4", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl128_speakerjl2563_speakerjl2564_20_2_98_s2", "dataset": "v1_talk", "ok": false, "reason": "C: '먹 다리 밥','오천 배 어사','풍당' 비문"}
+{"id": "talk_set1_collectorjl124_speakerjl1531_speakerjl1532_6_0_80_s6", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl561_speakerjl562_6_0_116_s13", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2266_speakerjl2267_0_1_8_112_s7", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '여워버리지' 사투리"}
+{"id": "talk_set1_collectorjl121_speakerjl2641_speakerjl2642_4_2_77_s1", "dataset": "v1_talk", "ok": false, "reason": "B: '귀하기' vs '기여하기' 불일치, 문맥 불명"}
+{"id": "talk_set1_collectorjl121_speakerjl2962_speakerjl2963_6_5_87_s1", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2962_speakerjl2963_12_1_132_s9", "dataset": "v1_talk", "ok": false, "reason": "A: '똥 킬라', '키울 것이여' 사투리·오인식"}
+{"id": "talk_set1_collectorjl116_speakerjl1229_speakerjl1230_2_0_83_s6", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '테레비','먹읍디다' 비표준"}
+{"id": "talk_set1_collectorjl115_speakerjl2125_speakerjl2126_19_8_42_s1", "dataset": "v1_talk", "ok": false, "reason": "C: 조각 문장, '밥을 해서 다녀' 의미 불명"}
+{"id": "talk_set1_collectorjl115_speakerjl2405_speakerjl2406_3_2_1_101_s12", "dataset": "v1_talk", "ok": false, "reason": "A: '효모 잡고','회원제' 오인식"}
+{"id": "talk_set1_collectorjl121_speakerjl2641_speakerjl2642_2_2_115_s8", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2641_speakerjl2642_16_1_102_s5", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '햇가족이여' 오기·사투리"}
+{"id": "talk_set1_collectorjl115_speakerjl2266_speakerjl2267_0_1_10_116_s1", "dataset": "v1_talk", "ok": false, "reason": "C: '식구가 주는데' 등 의미 불명"}
+{"id": "talk_set1_collectorjl115_speakerjl2341_speakerjl2342_0_4_2_121_s5", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '시방','복이여' 사투리"}
+{"id": "talk_set1_collectorjl115_speakerjl2504_speakerjl2505_2_0_49_s4", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2341_speakerjl2342_0_6_8_105_s2", "dataset": "v1_talk", "ok": false, "reason": "C: '갑시가','호스/호수' 비문"}
+{"id": "talk_set1_collectorjl116_speakerjl1229_speakerjl1230_10_0_71_s2", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl128_speakerjl112_speakerjl113_2_0_1_117_s2", "dataset": "v1_talk", "ok": false, "reason": "A: '무악산/무학산','천변산' 지명 오류"}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_2_4_86_s5", "dataset": "v1_talk", "ok": false, "reason": "C: '관계가 못 한다고 하기가 어렵다고' 비문"}
+{"id": "talk_set1_collectorjl116_speakerjl701_speakerjl702_17_2_50_s9", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl104_speakerjl491_speakerjl492_5_0_381_s15", "dataset": "v1_talk", "ok": false, "reason": "D: 의식→으식 발음 표기 차이 위주"}
+{"id": "talk_set1_collectorjl116_speakerjl1229_speakerjl1230_14_0_90_s12", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2341_speakerjl2342_0_6_11_82_s7", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '낳어' 사투리, '가자 얼마 안 돼' 비문"}
+{"id": "talk_set1_collectorjl121_speakerjl2747_speakerjl2748_4_0_61_s5", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2266_speakerjl2267_0_1_7_116_s8", "dataset": "v1_talk", "ok": false, "reason": "A: '소띤데' 오인식"}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_12_6_29_s1", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '뭐신고 뭐여','암것도' 사투리"}
+{"id": "talk_set1_collectorjl115_speakerjl2266_speakerjl2267_0_0_11_110_s1", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2962_speakerjl2963_12_0_90_s4", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl116_speakerjl701_speakerjl702_5_0_36_s3", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '댕기지','반가웁게' 사투리, '먼 동 하는' 불명"}
+{"id": "talk_set1_collectorjl116_speakerjl701_speakerjl702_14_1_80_s1", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2405_speakerjl2406_17_1_26_s5", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '보재' 비표준"}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_2_3_112_s8", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2711_speakerjl2712_0_2_116_s2", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl104_speakerjl1192_speakerjl1193_1_1_5_63_s1", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl116_speakerjl636_speakerjl637_13_0_131_s4", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2962_speakerjl2963_3_6_61_s9", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl116_speakerjl1010_speakerjl1011_22_0_48_s5", "dataset": "v1_talk", "ok": false, "reason": "C: '역시를 해' 의미 불명"}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_14_0_103_s5", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_12_5_109_s3", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl128_speakerjl1863_speakerjl1864_3_0_59_s14", "dataset": "v1_talk", "ok": false, "reason": "C: '바쳐','쒀 거든' 등 비문, 되/대 불일치"}
+{"id": "talk_set1_collectorjl121_speakerjl2962_speakerjl2963_6_4_105_s6", "dataset": "v1_talk", "ok": false, "reason": "C: 주어·서술 불일치로 의미 불명"}
+{"id": "talk_set1_collectorjl116_speakerjl633_speakerjl634_3_0_271_s24", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl124_speakerjl3158_speakerjl3159_4_0_133_s2", "dataset": "v1_talk", "ok": false, "reason": "D: 요줌/어트게 등 표기 노이즈 위주"}
+{"id": "talk_set1_collectorjl116_speakerjl636_speakerjl637_4_0_176_s10", "dataset": "v1_talk", "ok": false, "reason": "A: '어떻데','안겨','맛나 대' 오인식"}
+{"id": "talk_set1_collectorjl121_speakerjl2962_speakerjl2963_6_3_32_s2", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl122_speakerjl718_speakerjl719_4_0_133_s10", "dataset": "v1_talk", "ok": false, "reason": "D: T 오타 '함 때', 짓는/지은 불일치"}
+{"id": "talk_set1_collectorjl121_speakerjl2711_speakerjl2712_4_0_63_s5", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '인자','화 투' 사투리·띄어쓰기 오류"}
+{"id": "talk_set1_collectorjl116_speakerjl1010_speakerjl1011_9_0_41_s8", "dataset": "v1_talk", "ok": false, "reason": "B: '아무것도 안하고' vs '암상 탄하고' 불일치"}
+{"id": "talk_set1_collectorjl121_speakerjl2711_speakerjl2712_1_1_90_s2", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl116_speakerjl1229_speakerjl1230_5_1_50_s5", "dataset": "v1_talk", "ok": false, "reason": "D: T 오타 '수학'(수확)"}
+{"id": "talk_set1_collectorjl116_speakerjl1022_speakerjl1023_6_0_100_s2", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl128_speakerjl1098_speakerjl1099_2_0_133_s3", "dataset": "v1_talk", "ok": false, "reason": "A: '오요요 부른 놈' 의미 불명"}
+{"id": "talk_set1_collectorjl121_speakerjl2962_speakerjl2963_3_4_100_s1", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl122_speakerjl718_speakerjl719_6_0_126_s3", "dataset": "v1_talk", "ok": false, "reason": "C: '오십세살 스물 몇 살 먹어서 가가지고' 비문"}
+{"id": "talk_set1_collectorjl115_speakerjl2125_speakerjl2126_3_0_164_s30", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '인자','남의네' 사투리"}
+{"id": "talk_set1_collectorjl115_speakerjl2125_speakerjl2126_8_0_7_106_s1", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '아바트','될 것이야' 비표준"}
+{"id": "talk_set1_collectorjl121_speakerjl2962_speakerjl2963_3_2_98_s10", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '산 게' 사투리"}
+{"id": "talk_set1_collectorjl121_speakerjl2962_speakerjl2963_9_1_121_s6", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl124_speakerjl1754_speakerjl1755_2_0_172_s5", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl116_speakerjl701_speakerjl702_7_0_55_s3", "dataset": "v1_talk", "ok": false, "reason": "C: '안을 사람 없는 사람','당 잘해요' 의미 불명"}
+{"id": "talk_set1_collectorjl115_speakerjl2405_speakerjl2406_17_0_39_s5", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2405_speakerjl2406_3_1_94_s2", "dataset": "v1_talk", "ok": false, "reason": "B: '꿰매' vs '꾸며' 불일치"}
+{"id": "talk_set1_collectorjl128_speakerjl2563_speakerjl2564_13_0_111_s2", "dataset": "v1_talk", "ok": false, "reason": "C: '찌러져더라','뇌가 말라버렸더래' 비문"}
+{"id": "talk_set1_collectorjl115_speakerjl2341_speakerjl2342_0_6_0_99_s2", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2266_speakerjl2267_0_0_23_84_s4", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl128_speakerjl1863_speakerjl1864_4_0_98_s7", "dataset": "v1_talk", "ok": false, "reason": "A: '상기 안들어','자족들','꼬치','으래 끈' 오인식·사투리"}
+{"id": "talk_set1_collectorjl128_speakerjl1452_speakerjl1453_16_0_2_89_s5", "dataset": "v1_talk", "ok": false, "reason": "B: '당일이라거나' vs '당했다거나', 모이듯이/보이듯이 불일치"}
+{"id": "talk_set1_collectorjl115_speakerjl2504_speakerjl2505_0_0_3_121_s8", "dataset": "v1_talk", "ok": false, "reason": "A: '고치가 세갠데' 오인식"}
+{"id": "talk_set1_collectorjl128_speakerjl2563_speakerjl2564_1_2_105_s3", "dataset": "v1_talk", "ok": false, "reason": "A: '제사 지는','내 죽은 사람' 오기·비문"}
+{"id": "talk_set1_collectorjl115_speakerjl2405_speakerjl2406_16_0_118_s4", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl116_speakerjl1010_speakerjl1011_4_0_68_s3", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2504_speakerjl2505_0_0_2_106_s13", "dataset": "v1_talk", "ok": false, "reason": "D: 이제→인제 외 차이 없음, 문장도 불명확"}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_3_5_91_s2", "dataset": "v1_talk", "ok": false, "reason": "C: '할 뭣이 못 되고' 의미 불명"}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_1_3_110_s5", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2341_speakerjl2342_0_6_5_118_s4", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_6_3_33_s1", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2341_speakerjl2342_0_11_54_s9", "dataset": "v1_talk", "ok": false, "reason": "A: '대모자','00000' 오인식·마스킹"}
+{"id": "talk_set1_collectorjl121_speakerjl2962_speakerjl2963_7_0_95_s2", "dataset": "v1_talk", "ok": false, "reason": "A: '집기 하고 그러면 선다','보양' 의미 불명"}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_12_4_97_s7", "dataset": "v1_talk", "ok": false, "reason": "C: '내보고','내 불 때에는' 의미 불명"}
+{"id": "talk_set1_collectorjl116_speakerjl636_speakerjl637_15_0_82_s8", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl116_speakerjl636_speakerjl637_18_0_105_s6", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl104_speakerjl1192_speakerjl1193_1_1_0_60_s2", "dataset": "v1_talk", "ok": false, "reason": "B: '전하고' vs '절허고' 불일치"}
+{"id": "talk_set1_collectorjl128_speakerjl2643_speakerjl2644_9_1_45_s2", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl116_speakerjl701_speakerjl702_16_0_53_s2", "dataset": "v1_talk", "ok": false, "reason": "A: '국물 먹어서 하고' 의미 불명"}
+{"id": "talk_set1_collectorjl128_speakerjl2643_speakerjl2644_22_0_108_s3", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl695_speakerjl696_7_0_47_s3", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2962_speakerjl2963_13_0_82_s8", "dataset": "v1_talk", "ok": false, "reason": "A: '꾸며주면은'(꿰매주면) 오인식"}
+{"id": "talk_set1_collectorjl121_speakerjl845_speakerjl846_12_0_43_s2", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl122_speakerjl718_speakerjl719_1_0_102_s6", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2341_speakerjl2342_0_8_14_116_s6", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl106_speakerjl781_speakerjl782_8_0_102_s4", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl116_speakerjl701_speakerjl702_13_1_65_s9", "dataset": "v1_talk", "ok": false, "reason": "C: '저기 하면 깨끗하고 멋도 그러니까' 의미 불명"}
+{"id": "talk_set1_collectorjl104_speakerjl498_speakerjl499_8_0_240_s7", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2341_speakerjl2342_0_4_7_98_s4", "dataset": "v1_talk", "ok": false, "reason": "C: '추미로만','자지가' 등 비문·오인식"}
+{"id": "talk_set1_collectorjl115_speakerjl2405_speakerjl2406_3_2_2_110_s1", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl122_speakerjl718_speakerjl719_8_0_141_s1", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl128_speakerjl1863_speakerjl1864_6_0_103_s4", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '인자' 사투리"}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_9_0_105_s7", "dataset": "v1_talk", "ok": false, "reason": "C: '아버지 돼서' 의미 불명"}
+{"id": "talk_set1_collectorjl116_speakerjl701_speakerjl702_3_0_59_s2", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl128_speakerjl2643_speakerjl2644_12_0_108_s3", "dataset": "v1_talk", "ok": false, "reason": "A: '소은','손을 키우는' 오인식"}
+{"id": "talk_set1_collectorjl121_speakerjl2747_speakerjl2748_15_3_115_s7", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '받으고' 비표준"}
+{"id": "talk_set1_collectorjl115_speakerjl2341_speakerjl2342_0_4_1_99_s2", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2405_speakerjl2406_2_0_29_s2", "dataset": "v1_talk", "ok": false, "reason": "A: standard '이해'(이태) 오기"}
+{"id": "talk_set1_collectorjl116_speakerjl1022_speakerjl1023_8_0_13_s1", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2405_speakerjl2406_16_2_34_s1", "dataset": "v1_talk", "ok": false, "reason": "B: '있어야하니까' vs '쓰양게' 불일치"}
+{"id": "talk_set1_collectorjl116_speakerjl1229_speakerjl1230_0_1_56_s10", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl124_speakerjl1257_speakerjl1258_4_0_133_s3", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2341_speakerjl2342_0_4_6_113_s9", "dataset": "v1_talk", "ok": false, "reason": "A: '상당다하드만','구인하고' 오인식"}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_8_4_79_s6", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2266_speakerjl2267_0_0_18_120_s7", "dataset": "v1_talk", "ok": false, "reason": "C: '산 사람도 그렇게 지진 게' 의미 불명"}
+{"id": "talk_set1_collectorjl115_speakerjl2405_speakerjl2406_3_4_1_89_s4", "dataset": "v1_talk", "ok": false, "reason": "C: '뭘로 가려고','꿈일 테지' 등 비문"}
+{"id": "talk_set1_collectorjl128_speakerjl2643_speakerjl2644_6_4_79_s2", "dataset": "v1_talk", "ok": false, "reason": "A: '열몇 표' 오기"}
+{"id": "talk_set1_collectorjl122_speakerjl1003_speakerjl1004_6_0_109_s5", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_2_1_56_s3", "dataset": "v1_talk", "ok": false, "reason": "C: '비껴가지 않고' 등 의미 불명, 사러/사로"}
+{"id": "talk_set1_collectorjl115_speakerjl2266_speakerjl2267_0_1_0_106_s11", "dataset": "v1_talk", "ok": false, "reason": "C: '꼭 애기라고 있어','동네 이야' 비문"}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_3_4_47_s2", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '에서라' 사투리"}
+{"id": "talk_set1_collectorjl116_speakerjl1022_speakerjl1023_11_0_65_s4", "dataset": "v1_talk", "ok": false, "reason": "D: '그뤃게' 오타 등 표기 노이즈 위주"}
+{"id": "talk_set1_collectorjl122_speakerjl1003_speakerjl1004_0_0_25_s1", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2962_speakerjl2963_9_0_121_s11", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '허고' 사투리"}
+{"id": "talk_set1_collectorjl116_speakerjl701_speakerjl702_20_1_61_s3", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2747_speakerjl2748_13_1_43_s4", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2266_speakerjl2267_0_4_7_121_s6", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '인자' 사투리"}
+{"id": "talk_set1_collectorjl121_speakerjl2962_speakerjl2963_15_6_108_s3", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '인자' 사투리"}
+{"id": "talk_set1_collectorjl121_speakerjl2962_speakerjl2963_14_3_126_s9", "dataset": "v1_talk", "ok": false, "reason": "C: '지리 있어 지레 지리' 반복·비문"}
+{"id": "talk_set1_collectorjl121_speakerjl2962_speakerjl2963_0_0_113_s4", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '잉' 사투리"}
+{"id": "talk_set1_collectorjl115_speakerjl2266_speakerjl2267_0_4_4_112_s2", "dataset": "v1_talk", "ok": false, "reason": "A: '온청','오청','부화' 오인식"}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_1_2_115_s10", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2747_speakerjl2748_14_0_68_s4", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl128_speakerjl1452_speakerjl1453_16_0_0_116_s9", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_4_3_50_s4", "dataset": "v1_talk", "ok": false, "reason": "C: '밭을 하나 줄라니까' 이후 의미 불명"}
+{"id": "talk_set1_collectorjl128_speakerjl2643_speakerjl2644_10_1_81_s1", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '생각하요' 사투리"}
+{"id": "talk_set1_collectorjl122_speakerjl718_speakerjl719_2_0_131_s6", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl561_speakerjl562_10_0_68_s6", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl104_speakerjl1192_speakerjl1193_1_1_4_126_s13", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2747_speakerjl2748_4_4_47_s3", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_7_5_107_s1", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl128_speakerjl2643_speakerjl2644_13_0_82_s6", "dataset": "v1_talk", "ok": false, "reason": "B: '꿰매서' vs '꾸며서', 신지/신어지지 불일치"}
+{"id": "talk_set1_collectorjl104_speakerjl431_speakerjl432_0_0_205_s9", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2405_speakerjl2406_17_5_14_s2", "dataset": "v1_talk", "ok": false, "reason": "C: '머리가 하두'에서 문장 절단"}
+{"id": "talk_set1_collectorjl115_speakerjl2266_speakerjl2267_0_0_21_76_s5", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '시방','몰르지' 사투리"}
+{"id": "talk_set1_collectorjl121_speakerjl2962_speakerjl2963_12_2_55_s1", "dataset": "v1_talk", "ok": false, "reason": "C: '고놈 때려 잡아서 기도 보고' 의미 불명"}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_15_0_114_s6", "dataset": "v1_talk", "ok": false, "reason": "C: '물 의식 한다는 것은' 의미 불명"}
+{"id": "talk_set1_collectorjl124_speakerjl1754_speakerjl1755_2_0_172_s6", "dataset": "v1_talk", "ok": false, "reason": "D: 축약·표기 차이 위주"}
+{"id": "talk_set1_collectorjl121_speakerjl2711_speakerjl2712_21_1_67_s3", "dataset": "v1_talk", "ok": false, "reason": "D: 이릏게/긋 표기 차이뿐, standard에 '산책로여가지고'"}
+{"id": "talk_set1_collectorjl128_speakerjl2643_speakerjl2644_7_0_115_s12", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2711_speakerjl2712_13_0_42_s4", "dataset": "v1_talk", "ok": false, "reason": "A: '메이크','뒤에가 서방님' 오인식"}
+{"id": "talk_set1_collectorjl121_speakerjl2747_speakerjl2748_4_0_61_s2", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2438_speakerjl2439_0_4_5_97_s1", "dataset": "v1_talk", "ok": false, "reason": "A: '두알 독을 가르면' 의미 불명"}
+{"id": "talk_set1_collectorjl116_speakerjl1022_speakerjl1023_7_0_89_s1", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2125_speakerjl2126_16_0_0_105_s19", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_13_1_70_s5", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '이라고','살생 양말' 비표준"}
+{"id": "talk_set1_collectorjl115_speakerjl2266_speakerjl2267_0_0_20_118_s12", "dataset": "v1_talk", "ok": false, "reason": "C: '그새도','지들 그런 짓 하려면은' 등 의미 불명확"}
+{"id": "talk_set1_collectorjl121_speakerjl1053_speakerjl1054_1_0_0_60_s2", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl116_speakerjl1343_speakerjl1344_1_0_169_s6", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl128_speakerjl1863_speakerjl1864_6_1_112_s9", "dataset": "v1_talk", "ok": false, "reason": "A: '세이죠','데리지 말고' 오인식"}
+{"id": "talk_set1_collectorjl116_speakerjl1010_speakerjl1011_19_0_58_s8", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '못 살어' 사투리, 따라다니지도/따르지들 불일치"}
+{"id": "talk_set1_collectorjl115_speakerjl561_speakerjl562_2_0_114_s14", "dataset": "v1_talk", "ok": false, "reason": "D: 그다/쭘/대니까 표기 노이즈뿐"}
+{"id": "talk_set1_collectorjl115_speakerjl561_speakerjl562_2_0_114_s8", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2962_speakerjl2963_3_0_85_s5", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl561_speakerjl562_14_0_127_s7", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl128_speakerjl1568_speakerjl1569_7_0_132_s10", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl104_speakerjl71_speakerjl72_8_0_109_s7", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl116_speakerjl1229_speakerjl1230_13_0_92_s7", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2711_speakerjl2712_21_1_67_s8", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2711_speakerjl2712_16_0_38_s1", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl561_speakerjl562_13_0_104_s6", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2962_speakerjl2963_1_5_53_s5", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '뒤쳐갖고' 비표준"}
+{"id": "talk_set1_collectorjl124_speakerjl3158_speakerjl3159_4_0_133_s13", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl116_speakerjl1010_speakerjl1011_18_0_22_s3", "dataset": "v1_talk", "ok": false, "reason": "C: '괴롭단말이 어디에 있어' 의미 불명, T 불일치"}
+{"id": "talk_set1_collectorjl116_speakerjl701_speakerjl702_14_0_57_s4", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2504_speakerjl2505_1_0_13_s2", "dataset": "v1_talk", "ok": false, "reason": "C: 미완결 조각 문장"}
+{"id": "talk_set1_collectorjl128_speakerjl2643_speakerjl2644_4_0_86_s3", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_2_3_112_s6", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2504_speakerjl2505_0_5_133_s1", "dataset": "v1_talk", "ok": false, "reason": "C: '연탄재 따라 다니는데','한 방을' 등 의미 불명"}
+{"id": "talk_set1_collectorjl104_speakerjl498_speakerjl499_10_0_89_s2", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2405_speakerjl2406_16_1_109_s12", "dataset": "v1_talk", "ok": false, "reason": "A: '물써져찌' 오인식"}
+{"id": "talk_set1_collectorjl121_speakerjl2711_speakerjl2712_3_1_55_s4", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '쑥깔' 사투리"}
+{"id": "talk_set1_collectorjl115_speakerjl2504_speakerjl2505_0_0_3_121_s13", "dataset": "v1_talk", "ok": false, "reason": "D: 이제→인제 외 차이 없음"}
+{"id": "talk_set1_collectorjl116_speakerjl1022_speakerjl1023_14_0_60_s4", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl128_speakerjl1568_speakerjl1569_7_0_132_s13", "dataset": "v1_talk", "ok": false, "reason": "D: T 오타 '게을은'(겨울)"}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_7_3_93_s3", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2405_speakerjl2406_4_0_70_s13", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl124_speakerjl1257_speakerjl1258_6_0_149_s2", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl124_speakerjl1257_speakerjl1258_5_0_130_s8", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2266_speakerjl2267_0_1_8_112_s11", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2266_speakerjl2267_0_1_10_116_s4", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2341_speakerjl2342_0_6_8_105_s4", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_7_5_107_s2", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_1_4_118_s4", "dataset": "v1_talk", "ok": false, "reason": "B: '네' vs '아들레들이' 불일치"}
+{"id": "talk_set1_collectorjl104_speakerjl431_speakerjl432_1_0_200_s10", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_2_3_112_s4", "dataset": "v1_talk", "ok": false, "reason": "B: '클로버 병원' vs '클롬바' 고유명 불일치"}
+{"id": "talk_set1_collectorjl116_speakerjl1229_speakerjl1230_14_0_90_s11", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_8_2_111_s1", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '돈이로' 사투리, '돈 아까 없고' 의미 불명"}
+{"id": "talk_set1_collectorjl115_speakerjl2266_speakerjl2267_0_4_1_120_s8", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2504_speakerjl2505_0_11_0_119_s14", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '허청' 사투리"}
+{"id": "talk_set1_collectorjl104_speakerjl431_speakerjl432_2_0_215_s20", "dataset": "v1_talk", "ok": false, "reason": "C: '그래서 이 그냥 검사할 때' 절단"}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_7_5_107_s4", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl561_speakerjl562_2_0_114_s6", "dataset": "v1_talk", "ok": false, "reason": "D: T 오타 '걸고'(걷고) 등 표기 차이 위주"}
+{"id": "talk_set1_collectorjl128_speakerjl2643_speakerjl2644_6_1_61_s2", "dataset": "v1_talk", "ok": false, "reason": "C: '양념 맛이라나 먹으라면' 의미 불명"}
+{"id": "talk_set1_collectorjl116_speakerjl1229_speakerjl1230_1_0_119_s19", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_7_3_93_s2", "dataset": "v1_talk", "ok": false, "reason": "A: '눅가죽' 오인식, '한 마디 없이' 불명"}
+{"id": "talk_set1_collectorjl115_speakerjl2266_speakerjl2267_0_1_10_116_s12", "dataset": "v1_talk", "ok": false, "reason": "C: '진흙에서 거기 깊은 지는' 의미 불명, T 불일치"}
+{"id": "talk_set1_collectorjl124_speakerjl1531_speakerjl1532_6_0_80_s7", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl116_speakerjl1022_speakerjl1023_6_0_100_s6", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2962_speakerjl2963_3_2_98_s3", "dataset": "v1_talk", "ok": false, "reason": "A: '잡버집','내만한 데' 오인식"}
+{"id": "talk_set1_collectorjl115_speakerjl2125_speakerjl2126_8_0_7_106_s8", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '비고'(베고) 사투리, '로타리에서' 불명"}
+{"id": "talk_set1_collectorjl115_speakerjl2266_speakerjl2267_0_1_7_116_s2", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2641_speakerjl2642_9_0_90_s7", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '테레비'"}
+{"id": "talk_set1_collectorjl124_speakerjl1257_speakerjl1258_4_0_133_s2", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2504_speakerjl2505_0_11_2_113_s4", "dataset": "v1_talk", "ok": false, "reason": "C: '두 번 씩 일주일 안 만나면' 등 의미 불명"}
+{"id": "talk_set1_collectorjl115_speakerjl2266_speakerjl2267_0_4_12_118_s1", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2504_speakerjl2505_0_11_0_119_s6", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl128_speakerjl112_speakerjl113_2_0_1_117_s3", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl116_speakerjl1010_speakerjl1011_15_0_58_s6", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2711_speakerjl2712_0_2_116_s9", "dataset": "v1_talk", "ok": false, "reason": "A: '자기 엄마 기를' 오인식"}
+{"id": "talk_set1_collectorjl104_speakerjl498_speakerjl499_7_0_129_s8", "dataset": "v1_talk", "ok": false, "reason": "D: 그른데/인제/이릏게 표기 차이 위주"}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_6_1_103_s2", "dataset": "v1_talk", "ok": false, "reason": "D: T '무술을' 오기, '짬' 등 노이즈"}
+{"id": "talk_set1_collectorjl122_speakerjl1003_speakerjl1004_6_0_109_s12", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl116_speakerjl1229_speakerjl1230_9_0_85_s9", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '안하대요','안 들린다' 비표준"}
+{"id": "talk_set1_collectorjl121_speakerjl2962_speakerjl2963_3_0_85_s2", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2266_speakerjl2267_0_4_7_121_s4", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '인자','댕겼어','근게' 사투리"}
+{"id": "talk_set1_collectorjl115_speakerjl2405_speakerjl2406_17_1_26_s4", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl104_speakerjl498_speakerjl499_3_0_187_s2", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl128_speakerjl2643_speakerjl2644_7_0_115_s3", "dataset": "v1_talk", "ok": false, "reason": "D: T 오타 '돟아도'"}
+{"id": "talk_set1_collectorjl121_speakerjl2641_speakerjl2642_7_1_92_s4", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl124_speakerjl3158_speakerjl3159_4_0_133_s6", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2504_speakerjl2505_1_1_35_s1", "dataset": "v1_talk", "ok": false, "reason": "C: '보름대로 하면' 의미 불명"}
+{"id": "talk_set1_collectorjl115_speakerjl2504_speakerjl2505_0_11_0_119_s13", "dataset": "v1_talk", "ok": false, "reason": "A: '지 뿔 지게','모아각고' 오기, 말라/말아 불일치"}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_8_2_111_s6", "dataset": "v1_talk", "ok": false, "reason": "C: '보면 ... 준 것은 못 하는데' 의미 불명"}
+{"id": "talk_set1_collectorjl115_speakerjl2504_speakerjl2505_0_11_0_119_s9", "dataset": "v1_talk", "ok": false, "reason": "D: 이제→인제 외 차이 없음"}
+{"id": "talk_set1_collectorjl121_speakerjl2962_speakerjl2963_15_3_120_s6", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2962_speakerjl2963_15_4_156_s7", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl104_speakerjl1192_speakerjl1193_1_1_5_63_s4", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2341_speakerjl2342_0_8_16_71_s7", "dataset": "v1_talk", "ok": false, "reason": "C: '어제 니 말도 모르는데' 의미 불명"}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_7_5_107_s9", "dataset": "v1_talk", "ok": false, "reason": "A: '무언에서' 오인식"}
+{"id": "talk_set1_collectorjl128_speakerjl2643_speakerjl2644_7_0_115_s8", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_2_3_112_s9", "dataset": "v1_talk", "ok": false, "reason": "D: T 오타 '소를'(손을)"}
+{"id": "talk_set1_collectorjl104_speakerjl431_speakerjl432_2_0_215_s11", "dataset": "v1_talk", "ok": false, "reason": "D: T '엣날 말로멀' 오기"}
+{"id": "talk_set1_collectorjl115_speakerjl2266_speakerjl2267_0_1_10_116_s3", "dataset": "v1_talk", "ok": false, "reason": "C: '큰 부채 오라면','저문 나갖고' 의미 불명"}
+{"id": "talk_set1_collectorjl116_speakerjl1010_speakerjl1011_4_0_68_s6", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2266_speakerjl2267_0_4_1_120_s5", "dataset": "v1_talk", "ok": false, "reason": "A: '힘은 낳았는데','뭐하나나' 오인식"}
+{"id": "talk_set1_collectorjl121_speakerjl2962_speakerjl2963_6_5_87_s4", "dataset": "v1_talk", "ok": false, "reason": "A: '청강','삼삼씩' 오인식"}
+{"id": "talk_set1_collectorjl128_speakerjl2563_speakerjl2564_20_2_98_s3", "dataset": "v1_talk", "ok": false, "reason": "C: '큰 웃음이','뭘 쓴다고' 의미 불명"}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_14_0_103_s4", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_8_2_111_s7", "dataset": "v1_talk", "ok": false, "reason": "A: '사립이 이라서' 오기"}
+{"id": "talk_set1_collectorjl115_speakerjl2405_speakerjl2406_16_0_118_s6", "dataset": "v1_talk", "ok": false, "reason": "A: '넘들하 고 는','감 접 을' 사투리·띄어쓰기 오류"}
+{"id": "talk_set1_collectorjl116_speakerjl636_speakerjl637_4_0_176_s3", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2125_speakerjl2126_8_0_2_88_s2", "dataset": "v1_talk", "ok": false, "reason": "C: 끝 절단, '손해을' 오타"}
+{"id": "talk_set1_collectorjl121_speakerjl695_speakerjl696_6_1_159_s18", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_12_5_109_s5", "dataset": "v1_talk", "ok": false, "reason": "C: '망이라고 나왔어','많아 높아라' 의미 불명"}
+{"id": "talk_set1_collectorjl115_speakerjl2341_speakerjl2342_0_6_6_117_s5", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_6_3_33_s3", "dataset": "v1_talk", "ok": false, "reason": "C: '자기가 물 뿌려 그런지' 의미 불명"}
+{"id": "talk_set1_collectorjl115_speakerjl2341_speakerjl2342_0_12_3_116_s9", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 '시방', 홍시/홍수 불일치"}
+{"id": "talk_set1_collectorjl115_speakerjl561_speakerjl562_2_0_114_s13", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl128_speakerjl1568_speakerjl1569_8_0_189_s28", "dataset": "v1_talk", "ok": false, "reason": "C: '대 해결 대 해결' 비문"}
+{"id": "talk_set1_collectorjl121_speakerjl2962_speakerjl2963_3_2_98_s8", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl124_speakerjl1754_speakerjl1755_2_0_172_s14", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2266_speakerjl2267_0_1_7_116_s6", "dataset": "v1_talk", "ok": false, "reason": "C: '떡 하나 낳았는데','전 인데','쩍게' 의미 불명"}
+{"id": "talk_set1_collectorjl115_speakerjl2125_speakerjl2126_3_0_164_s8", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_2_3_112_s3", "dataset": "v1_talk", "ok": false, "reason": "B: '해가 다 되었어' vs '되었제 했는디' 불일치"}
+{"id": "talk_set1_collectorjl115_speakerjl2341_speakerjl2342_0_6_6_117_s1", "dataset": "v1_talk", "ok": false, "reason": "C: '수를 들리가' 등 의미 불명"}
+{"id": "talk_set1_collectorjl116_speakerjl1010_speakerjl1011_4_0_68_s7", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl116_speakerjl1229_speakerjl1230_1_0_119_s17", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl128_speakerjl2643_speakerjl2644_6_1_61_s7", "dataset": "v1_talk", "ok": false, "reason": "A: standard '사쓴데' 오기, 줍니다/줍디다 불일치"}
+{"id": "talk_set1_collectorjl124_speakerjl3158_speakerjl3159_4_0_133_s3", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_10_0_100_s9", "dataset": "v1_talk", "ok": false, "reason": "C: 후반부 '못하면 맞은가 봐요' 의미 불명"}
+{"id": "talk_set1_collectorjl115_speakerjl2504_speakerjl2505_0_0_3_121_s7", "dataset": "v1_talk", "ok": false, "reason": "D: 이제→인제 외 차이 미미"}
+{"id": "talk_set1_collectorjl115_speakerjl2341_speakerjl2342_0_8_3_119_s12", "dataset": "v1_talk", "ok": false, "reason": "B: '그만 해' vs '오만 혀' 불일치"}
+{"id": "talk_set1_collectorjl115_speakerjl2266_speakerjl2267_0_4_7_121_s2", "dataset": "v1_talk", "ok": false, "reason": "C: '외와갖고','방울치기' 의미 불명"}
+{"id": "talk_set1_collectorjl121_speakerjl2962_speakerjl2963_12_0_90_s6", "dataset": "v1_talk", "ok": false, "reason": "B: '대들면은' vs '개불면은' 불일치"}
+{"id": "talk_set1_collectorjl116_speakerjl1229_speakerjl1230_22_0_39_s4", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl128_speakerjl1863_speakerjl1864_6_0_103_s7", "dataset": "v1_talk", "ok": false, "reason": "B,C: 저희들에게와 즈그들보다 다름, 그 하겠는데 불완전"}
+{"id": "talk_set1_collectorjl121_speakerjl2825_speakerjl2826_8_2_111_s4", "dataset": "v1_talk", "ok": false, "reason": "A,C: 자폐가 없으니까 인문가는, 놔보으면 등 잘못 들은 말"}
+{"id": "talk_set1_collectorjl116_speakerjl1229_speakerjl1230_9_0_85_s3", "dataset": "v1_talk", "ok": true, "reason": ""}
+{"id": "talk_set1_collectorjl115_speakerjl2341_speakerjl2342_0_4_6_113_s5", "dataset": "v1_talk", "ok": false, "reason": "C: 뜻을 알기 어려움"}
+{"id": "talk_set1_collectorjl121_speakerjl2962_speakerjl2963_1_3_104_s8", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 사투리 한나도"}
+{"id": "talk_set1_collectorjl121_speakerjl2962_speakerjl2963_4_4_36_s1", "dataset": "v1_talk", "ok": false, "reason": "A,C: standard에 사투리 고치, 셋이가, 문장 깨짐"}
+{"id": "talk_set1_collectorjl116_speakerjl1022_speakerjl1023_8_1_44_s1", "dataset": "v1_talk", "ok": false, "reason": "A: standard에 사투리 같애요, 간투사 에 반복"}

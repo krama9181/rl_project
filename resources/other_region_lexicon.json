@@ -1,0 +1,404 @@
+{
+ "rules": {
+  "MAX_JEOLLA_ANSWERS": 3
+ },
+ "stats": {
+  "candidates": 105,
+  "kept_words": 35,
+  "kept_suffixes": 28,
+  "by_region": {
+   "경상": 22,
+   "충청": 11,
+   "강원": 8,
+   "제주": 22
+  },
+  "texts": {
+   "jeolla_answers": 10236,
+   "standard_answers": 10236,
+   "model_standard": 1560,
+   "model_dialect_prompt": 1080
+  }
+ },
+ "words": {
+  "단디": {
+   "region": "경상",
+   "gloss": "단단히",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "퍼뜩": {
+   "region": "경상",
+   "gloss": "빨리",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "쪼매만": {
+   "region": "경상",
+   "gloss": "조금만",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "가시나": {
+   "region": "경상",
+   "gloss": "계집애",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "우짜노": {
+   "region": "경상",
+   "gloss": "어떡하니",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "문디": {
+   "region": "경상",
+   "gloss": "문둥이",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "정구지": {
+   "region": "경상",
+   "gloss": "부추",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "와이라노": {
+   "region": "경상",
+   "gloss": "왜 이러니",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "쌔리": {
+   "region": "경상",
+   "gloss": "세게",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "파이다": {
+   "region": "경상",
+   "gloss": "좋지 않다",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "그려유": {
+   "region": "충청",
+   "gloss": "그래요",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "그류": {
+   "region": "충청",
+   "gloss": "그래요",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "냅둬유": {
+   "region": "충청",
+   "gloss": "내버려 두세요",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "워뗘": {
+   "region": "충청",
+   "gloss": "어때",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "괜찮어유": {
+   "region": "충청",
+   "gloss": "괜찮아요",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "우야": {
+   "region": "강원",
+   "gloss": "어떻게",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "감재": {
+   "region": "강원",
+   "gloss": "감자",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "옥시기": {
+   "region": "강원",
+   "gloss": "옥수수",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "우터": {
+   "region": "강원",
+   "gloss": "어떻게",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "우트케": {
+   "region": "강원",
+   "gloss": "어떻게",
+   "jeolla_answers": 1,
+   "model_dialect_prompt_answers": 0
+  },
+  "내레": {
+   "region": "강원",
+   "gloss": "내가",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "혼저옵서예": {
+   "region": "제주",
+   "gloss": "어서 오세요",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "옵서": {
+   "region": "제주",
+   "gloss": "오세요",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "옵서예": {
+   "region": "제주",
+   "gloss": "오세요",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "하르방": {
+   "region": "제주",
+   "gloss": "할아버지",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "할망": {
+   "region": "제주",
+   "gloss": "할머니",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "하영": {
+   "region": "제주",
+   "gloss": "많이",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 1
+  },
+  "게메": {
+   "region": "제주",
+   "gloss": "글쎄",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "몽생이": {
+   "region": "제주",
+   "gloss": "망아지",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "비바리": {
+   "region": "제주",
+   "gloss": "처녀",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "놀멍": {
+   "region": "제주",
+   "gloss": "놀면서",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "쉬멍": {
+   "region": "제주",
+   "gloss": "쉬면서",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "감수광": {
+   "region": "제주",
+   "gloss": "가십니까",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "어드레": {
+   "region": "제주",
+   "gloss": "어디로",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "경해도": {
+   "region": "제주",
+   "gloss": "그래도",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  }
+ },
+ "suffixes": {
+  "습니더": {
+   "region": "경상",
+   "gloss": "~습니다",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 6
+  },
+  "합니더": {
+   "region": "경상",
+   "gloss": "~합니다",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 1
+  },
+  "입니더": {
+   "region": "경상",
+   "gloss": "~입니다",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 1
+  },
+  "십니더": {
+   "region": "경상",
+   "gloss": "~십니다",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "습니꺼": {
+   "region": "경상",
+   "gloss": "~습니까",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 1
+  },
+  "십니꺼": {
+   "region": "경상",
+   "gloss": "~십니까",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "니꺼": {
+   "region": "경상",
+   "gloss": "~니까(의문)",
+   "jeolla_answers": 1,
+   "model_dialect_prompt_answers": 0
+  },
+  "능교": {
+   "region": "경상",
+   "gloss": "~는가요",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 1
+  },
+  "는교": {
+   "region": "경상",
+   "gloss": "~는가요",
+   "jeolla_answers": 1,
+   "model_dialect_prompt_answers": 0
+  },
+  "카더라": {
+   "region": "경상",
+   "gloss": "~하더라",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "데이": {
+   "region": "경상",
+   "gloss": "~다(강조)",
+   "jeolla_answers": 2,
+   "model_dialect_prompt_answers": 3
+  },
+  "심더": {
+   "region": "경상",
+   "gloss": "~습니다",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 1
+  },
+  "했슈": {
+   "region": "충청",
+   "gloss": "~했어요",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "해유": {
+   "region": "충청",
+   "gloss": "~해요",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 1
+  },
+  "시유": {
+   "region": "충청",
+   "gloss": "~세요",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 1
+  },
+  "구먼유": {
+   "region": "충청",
+   "gloss": "~구먼요",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 1
+  },
+  "남유": {
+   "region": "충청",
+   "gloss": "~나요",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "여유": {
+   "region": "충청",
+   "gloss": "~이에요",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 1
+  },
+  "했드래요": {
+   "region": "강원",
+   "gloss": "~했더래요",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "잖소": {
+   "region": "강원",
+   "gloss": "~잖아요",
+   "jeolla_answers": 1,
+   "model_dialect_prompt_answers": 1
+  },
+  "마씸": {
+   "region": "제주",
+   "gloss": "~요",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "우꽈": {
+   "region": "제주",
+   "gloss": "~습니까",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "수과": {
+   "region": "제주",
+   "gloss": "~습니까",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "쑤다": {
+   "region": "제주",
+   "gloss": "~습니다",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "쿠다": {
+   "region": "제주",
+   "gloss": "~겠습니다",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "쿠과": {
+   "region": "제주",
+   "gloss": "~겠습니까",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "수광": {
+   "region": "제주",
+   "gloss": "~십니까",
+   "jeolla_answers": 0,
+   "model_dialect_prompt_answers": 0
+  },
+  "꽈": {
+   "region": "제주",
+   "gloss": "~까요",
+   "jeolla_answers": 1,
+   "model_dialect_prompt_answers": 1
+  }
+ }
+}
