@@ -381,7 +381,7 @@ SFT(mix4)에서 시작한 RL은 학습 중 검증(vLLM greedy, 최대 256토큰,
 
 가장 성능이 좋았던 **SFT(mix4) + PPO 규칙 보상 90 step** 체크포인트를 공개합니다(사투리 F1 0.337).
 
-- Hugging Face: `<업로드 후 링크>`
+- Hugging Face: https://huggingface.co/jun1990/rl_project
 - 모델 카드, 사용법, 라이선스: `hf_model/README.md`
 
 verl FSDP 체크포인트를 HF 형식으로 바꾼 방법:

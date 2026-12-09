@@ -37,7 +37,7 @@ repetition_penalty를 높이면 입력 문장의 토큰에도 벌점이 걸려 �
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-name = "<이 저장소 이름>"
+name = "jun1990/rl_project"
 tok = AutoTokenizer.from_pretrained(name)
 model = AutoModelForCausalLM.from_pretrained(name, dtype=torch.bfloat16).eval()
 
