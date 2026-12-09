@@ -4,6 +4,8 @@
 
 표준어 문장을 입력받아 **뜻은 그대로 두고 전라도 사투리로 바꾸는** 작은 언어 모델(HyperCLOVAX-SEED-Text-Instruct-0.5B)을 SFT와 강화학습(PPO, DAPO)으로 학습한 프로젝트입니다.
 
+학습된 모델: [jun1990/rl_project](https://huggingface.co/jun1990/rl_project) (Hugging Face, 사용법은 [8. 학습된 모델](#8-학습된-모델))
+
 목표
 1. LLM의 스타일(말투) 제어에 효과적인 강화학습 알고리즘 확인 (PPO와 DAPO 비교)
 2. 보상 함수 설계(사전 기반 규칙 보상과 LLM 채점 보상)에 따른 사투리 생성 품질 비교
